@@ -1,0 +1,35 @@
+{
+  "id": "psp-romsfun",
+  "name": "PEPE PSP (romsfun)",
+  "author": "pepestore",
+  "platform": "psp",
+  "repo": "shali1995/psp-romsfun",
+  "store_version": 1,
+  "description": "PSP games from romsfun.me (chd hidden, zip only)",
+  "files": [
+    {
+      "name": "catalog.lua",
+      "version": 1,
+      "size": 2567412,
+      "sha256": "f32fdae60c5aedf2684daf36c536360200d51c25ba036d4e950334a642d28ac6"
+    },
+    {
+      "name": "cov_index.lua",
+      "version": 1,
+      "size": 51666,
+      "sha256": "7fc71496c3cb3b33fd4b0948dce9cc04489945b1393e05056e1283e1e5240f21"
+    },
+    {
+      "name": "covers.pak",
+      "version": 1,
+      "size": 49372818,
+      "sha256": "265ecd97b048e2b55e28c7cac04d06e512c5c074204e7011434ff43509be7c78"
+    },
+    {
+      "name": "resolver.lua",
+      "version": 1,
+      "size": 1334,
+      "sha256": "a77c431a79a1e1c21ad5feb04e0374af4f41ae1bebb4eedd1a1f869766850d3f"
+    }
+  ]
+}
